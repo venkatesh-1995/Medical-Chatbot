@@ -1,0 +1,16 @@
+langchain-community
+langchain-core
+langchain-huggingFace
+sentence-transformers
+langchain-pinecone
+langchain-openrouter
+langchain-text-splitters
+pinecone
+python-dotenv
+pydantic
+fastapi
+uvicorn
+python-multipart
+pypdf
+-e .
+
